@@ -301,7 +301,7 @@ All inter-process communication uses XML-RPC with:
 ## Project Structure
 
 ```
-Distibuted_Library_Management_System/
+Distributed_Library_Management_System/
 │
 ├── manager.py              # Central management logic
 ├── server1.py              # Server instance 1 (Port 8000)
